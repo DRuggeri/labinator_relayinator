@@ -8,8 +8,7 @@
 #include <Adafruit_SSD1306.h>
 #include <Button2.h>
 
-// NOTE: backwards from board which counts up from right to left where this counts up from left to right
-const int pins[8] = { 13, 12, 14, 27, 26, 25, 33, 32 };
+const int pins[8] = { 32, 33, 25, 26, 27, 14, 12, 13 };
 const byte numChars = 64;
 
 #define SCREEN_WIDTH 128
